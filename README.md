@@ -1,2 +1,5 @@
 # AnesthesiaSim-A
-An AI-Driven Patient Simulation Framework for Advanced Airway &amp; Crisis Management
+An AI-Driven Patient Simulation Framework for Advanced Airway; Crisis Management
+prompt-engineered simulation framework that transforms standard AI LMAs into interactive, real-time patient simulators for student anesthetists. The project features calibrated prompt scripts that simulate critical perioperative crises—such as sudden laryngospasm, severe bronchospasm, or hemodynamic collapse during rapid sequence induction (RSI).
+Users must input clinical interventions sequentially (e.g., proper dosing of propofol, succinylcholine, or airway maneuvers), and the AI dynamically recalculates the 'patient's' vital signs based on actual clinical pharmacology. This open-source repository bridges the gap between digital technology and medical education, offering an accessible, zero-cost alternative to high-fidelity mechanical simulation labs."
+Innovation Highlights, Uses structured system instructions to force the AI to maintain strict clinical parameters without "breaking character." Brings advanced OSCE (Objective Structured Clinical Examination) preparation to low-resource settings using basic smartphone/web connectivity.
